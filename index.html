@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f0f0f0" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+    <title>Age calculator</title>
+  </head>
+  <body>
+    <main class="calculator" aria-labelledby="page-title">
+      <h1 class="visually-hidden" id="page-title">Age calculator</h1>
+      <form class="date-form" id="age-form" novalidate>
+        <div class="fields">
+          <div class="field" data-field="day">
+            <label for="day">Day</label>
+            <input id="day" name="day" type="number" inputmode="numeric" placeholder="DD" min="1" max="31" autocomplete="off" aria-describedby="day-error" />
+            <p class="error" id="day-error" aria-live="polite"></p>
+          </div>
+          <div class="field" data-field="month">
+            <label for="month">Month</label>
+            <input id="month" name="month" type="number" inputmode="numeric" placeholder="MM" min="1" max="12" autocomplete="off" aria-describedby="month-error" />
+            <p class="error" id="month-error" aria-live="polite"></p>
+          </div>
+          <div class="field" data-field="year">
+            <label for="year">Year</label>
+            <input id="year" name="year" type="number" inputmode="numeric" placeholder="YYYY" min="1" autocomplete="off" aria-describedby="year-error" />
+            <p class="error" id="year-error" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="submit-row">
+          <span class="rule" aria-hidden="true"></span>
+          <button class="submit-button" type="submit" aria-label="Calculate age">
+            <img src="./assets/images/icon-arrow.svg" alt="" />
+          </button>
+        </div>
+      </form>
+
+      <section class="results" aria-label="Calculated age" aria-live="polite" aria-atomic="true">
+        <p><span class="result-number" id="years">--</span><span class="result-unit">years</span></p>
+        <p><span class="result-number" id="months">--</span><span class="result-unit">months</span></p>
+        <p><span class="result-number" id="days">--</span><span class="result-unit">days</span></p>
+      </section>
+    </main>
+  </body>
+</html>
